@@ -15,6 +15,10 @@
 [![GitHub](https://img.shields.io/badge/📦_Исходники-GitHub-cccccc?style=flat-square)](https://github.com/DzDariya/daria-landing)
 [![Stack](https://img.shields.io/badge/Стек-HTML--CSS--JS-b8a4e0?style=flat-square)](https://github.com/DzDariya/daria-landing)
 
+## 📸 Как выглядит
+
+<a href="https://dzdariya.github.io/daria-landing/"><img src="assets/preview.png" alt="Дарья Иванова — сайт дизайнера интерьера" width="100%"></a>
+
 ## ✨ Возможности
 - Один длинный лендинг: обо мне, услуги, портфолио, этапы, контакты
 - Форма заявки уходит на `/api/request` (Netlify Function) в Telegram
