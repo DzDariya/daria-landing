@@ -1,38 +1,30 @@
-# Дарья Иванова — дизайнер без шаблонов
+# 🏠 Дарья Иванова — дизайнер без шаблонов
 
-Лендинг студии дизайна интерьера. Верстка на HTML/CSS/JS без сборщиков.
+> Лендинг дизайнера интерьера: эстетика плюс рабочие чертежи, а не красивая картинка.
 
-## Состав сайта
+**Задача:** снять три главных страха клиента («не впишется», «переделают ремонт», «чужая картинка») и записать его на консультацию.
+**Для кого:** владельцы квартир и загородных домов, которые планируют ремонт и выбирают дизайнера.
+**Что получилось:**
+- Секции-боли клиента, а рядом — что предлагается вместо них (планировка, электрика, чертежи ArchiCAD, цвет)
+- Портфолио из трёх кейсов с описанием решений и галереями на WebP
+- Этапы работы: консультация → планировка → концепция → рабочая документация
+- Форма записи на бесплатную первую консультацию с валидацией полей
+- Lightbox для проектов, мобильное меню, параллакс и мягкие анимации
 
-- `index.html` — разметка и тексты
-- `styles.css` — стили, адаптив, анимации
-- `script.js` — галереи, мобильное меню, форма заявки
-- `assets/` — оптимизированные изображения (WebP) и логотип
-- `server.mjs` — локальный сервер и отправка заявок в Telegram
-- `config.json` — токен бота и chat ID (**не загружать в GitHub**)
-- `.gitignore` — исключает секреты и исходники из репозитория
+[![Демо](https://img.shields.io/badge/💚_Демо-Открыть-8ee6a8?style=flat-square)](https://dzdariya.github.io/daria-landing/)
+[![GitHub](https://img.shields.io/badge/📦_Исходники-GitHub-cccccc?style=flat-square)](https://github.com/DzDariya/daria-landing)
+[![Stack](https://img.shields.io/badge/Стек-HTML--CSS--JS-b8a4e0?style=flat-square)](https://github.com/DzDariya/daria-landing)
 
-## Запуск локально
+## ✨ Возможности
+- Один длинный лендинг: обо мне, услуги, портфолио, этапы, контакты
+- Форма заявки уходит на `/api/request` (Netlify Function) в Telegram
+- Оптимизированные изображения WebP, адаптив под мобильные
+- Контакты в подвале: телефон и Telegram @darya_f_ivanova
 
-```bash
-node server.mjs
-```
+## 🚀 Как открыть
+- **Онлайн:** https://dzdariya.github.io/daria-landing/ — ничего устанавливать не нужно.
 
-Откройте http://localhost:3000
-
-## Внимание
-
-`config.json` содержит токен Telegram-бота. Если загрузить его в публичный репозиторий, ботом сможет пользоваться кто угодно. Файл добавлен в `.gitignore`.
-
-GitHub Pages умеет отдавать только статические файлы — `server.mjs` там не запустится, и форма не будет отправлять заявки.
-
-## Публикация на Netlify
-
-1. Загрузите в репозиторий: `index.html`, `styles.css`, `script.js`, `assets/`, `netlify.toml`, `netlify/functions/request.mjs`, `.gitignore`, `README.md`.
-2. В Netlify: **Add new site → Import an existing project** → выберите репозиторий `daria-landing`. Настройки возьмутся из `netlify.toml`.
-3. В **Site settings → Environment variables** добавьте:
-   - `TELEGRAM_BOT_TOKEN` — токен бота от @BotFather
-   - `TELEGRAM_CHAT_ID` — ваш chat ID
-4. Нажмите **Deploy**. Готово: форма будет отправлять заявки в Telegram через `/.netlify/functions/request`.
-
-Секреты хранятся в переменных окружения Netlify, а не в коде. `config.json` нужен только для локального запуска.
+## 🔧 Для разработчиков
+HTML/CSS/JS без сборщиков: `index.html`, `styles.css`, `script.js`, `assets/`, `server.mjs`, `netlify/functions/request.mjs`.
+Откройте `index.html` в браузере, либо `node server.mjs` → http://localhost:3000 (форма шлёт заявки в Telegram).
+Подробности по запуску и деплою — в [docs/TECHNICAL.md](docs/TECHNICAL.md).
